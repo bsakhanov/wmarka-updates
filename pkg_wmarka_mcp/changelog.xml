@@ -3,6 +3,17 @@
     <changelog>
         <element>pkg_wmarka_mcp</element>
         <type>package</type>
+        <version>1.8.0</version>
+        <addition>
+            <item>New setting «The assistant writes the page title» (on by default). Off: the browser page title stays empty and the site shows the article headline in the browser tab, search results and link cards; a new article then needs only a meta description, and the assistant is told not to fill in or propose a page title unless asked.</item>
+        </addition>
+        <change>
+            <item>With the setting off, the prompt templates no longer ask for a page title, and a page title passed anyway is saved with a warning instead of being measured against the length rules. Page titles that are already filled in are never changed.</item>
+        </change>
+    </changelog>
+    <changelog>
+        <element>pkg_wmarka_mcp</element>
+        <type>package</type>
         <version>1.7.1</version>
         <change>
             <item>With Wmarka Media on the site, images the assistant uploads go into its library like a photo dropped into it: its processing, day folder, name rule (prefix-YYYYMMDD-NN-tail) and registry record. Before, they kept their incoming name plus a random tail.</item>
