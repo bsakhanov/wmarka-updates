@@ -3,6 +3,46 @@
     <changelog>
         <element>pkg_wmarkamedia</element>
         <type>package</type>
+        <version>2.2.1</version>
+        <fix>
+            <item>Без права «Изменение» щелчок по снимку открывает карточку для просмотра: поля выключены, кнопки «Сохранить» нет. Раньше такой пользователь упирался в отказ.</item>
+            <item>Without the Edit permission, clicking a photo opens its card read-only: the fields are disabled and there is no Save button. Such a user used to get a refusal.</item>
+            <item>Без права «Видеть весь архив» блок «Где стоит» показывает только вышедшие и свои материалы; ссылка в правку материала — только тому, кто может его править.</item>
+            <item>Without View the whole archive, the “Where used” block lists only published articles and the user's own; the link to edit an article is shown only to those who may edit it.</item>
+            <item>Досчёт контрольных сумм больше не сдвигает дату последней полной сверки.</item>
+            <item>Computing missing checksums no longer moves the date of the last full scan.</item>
+            <item>Право «Доступ к API» (core.api) объявлено в правах компонента: «Сохранить» на вкладке «Права» его больше не стирает.</item>
+            <item>The API access permission (core.api) is declared among the component's permissions: Save on the Permissions tab no longer erases it.</item>
+            <item>Пустой список не советует сверку тому, кто её не может запустить; без «Видеть весь архив» фильтр «Автор» называет только авторов материалов со своими снимками.</item>
+            <item>An empty list no longer suggests a scan to a user who cannot run it; without View the whole archive, the Author filter lists only authors of articles that carry the user's own photos.</item>
+        </fix>
+    </changelog>
+    <changelog>
+        <element>pkg_wmarkamedia</element>
+        <type>package</type>
+        <version>2.2.0</version>
+        <addition>
+            <item>Ограничения задаются штатными правами Joomla — «Wmarka Media → Настройки → Права», по группам: «Создание», «Удаление», «Изменение состояния», «Видеть весь архив», «Файлотека».</item>
+            <item>Restrictions are set with standard Joomla permissions — Wmarka Media → Options → Permissions, per group: Create, Delete, Edit State, View the whole archive, Files.</item>
+            <item>Без «Видеть весь архив» пользователь видит в Фототеке и Файлотеке только загруженное им самим — в списке, в окне выбора, в счётчиках; карточка чужой записи и действия с ней — отказ.</item>
+            <item>Without View the whole archive a user sees only their own uploads in the Photo library and Files — in the list, the picker and the counters; another user's card and actions on it are refused.</item>
+            <item>Без права «Файлотека» раздел и окно выбора документа отвечают отказом, кнопки «Файлотека» в редакторе нет.</item>
+            <item>Without the Files permission the section and the document picker refuse access, and the editor has no Files button.</item>
+        </addition>
+        <change>
+            <item>Загрузка снимков и документов — по «Созданию» в Wmarka Media, а не в «Медиафайлах».</item>
+            <item>Uploading photos and documents is governed by Create in Wmarka Media, not in Media.</item>
+            <item>Установщик выдаёт новые права группам, которым это разрешали прежние правила, и называет их в сообщении; заданное раньше не трогает.</item>
+            <item>The installer grants the new permissions to the groups the previous rules allowed and names them in its message; permissions set earlier are left as they are.</item>
+        </change>
+        <security>
+            <item>Сверка, проверка оригиналов и копии документов — по праву «Изменение», а не по одному входу в компонент. Контроллеры исполняют только свои задачи; удаление — по «Удалению» компонента и только видимых пользователю записей.</item>
+            <item>Scans, original checks and document copies now require Edit rather than mere access to the component. Controllers run only their own tasks; deleting requires the component's Delete permission and applies only to records the user can see.</item>
+        </security>
+    </changelog>
+    <changelog>
+        <element>pkg_wmarkamedia</element>
+        <type>package</type>
         <version>2.1.8</version>
         <addition>
             <item>Кнопка «Видео» принимает диаграммы Datawrapper, Flourish и Infogram — ссылкой или кодом встраивания. На сайте диаграмма показывается сразу фреймом, без заставки и кнопки «пуск», во всю ширину текста и своей высоты; высота хранится в адресе диаграммы в тексте и переживает очистку текста. Поле «Видео» в материале понимает диаграммы так же.</item>
