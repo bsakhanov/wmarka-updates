@@ -3,6 +3,19 @@
     <changelog>
         <element>pkg_wmarkamedia</element>
         <type>package</type>
+        <version>2.3.0</version>
+        <addition>
+            <item>Точка фокуса снимка: в карточке щелчок по главному в кадре ставит точку, стрелки двигают её (с Shift — на 10 %), «Сбросить» убирает. Шаблон сайта строит обрезки превью и обложек вокруг неё через Helper\Focus::of(). Без права «Изменение» точка видна, но не правится.</item>
+            <item>Photo focal point: in the photo card a click on the main subject sets the point, arrow keys move it (with Shift by 10 %), Reset removes it. The site template builds thumbnail and cover crops around it via Helper\Focus::of(). Without the Edit permission the point is shown but cannot be changed.</item>
+        </addition>
+        <change>
+            <item>Обновление добавляет колонку focus и индекс в таблицу снимков; данные не меняются. Перед установкой сделайте резервную копию базы.</item>
+            <item>The update adds a focus column and an index to the photo table; no data is changed. Back up the database before installing.</item>
+        </change>
+    </changelog>
+    <changelog>
+        <element>pkg_wmarkamedia</element>
+        <type>package</type>
         <version>2.2.1</version>
         <fix>
             <item>Без права «Изменение» щелчок по снимку открывает карточку для просмотра: поля выключены, кнопки «Сохранить» нет. Раньше такой пользователь упирался в отказ.</item>
