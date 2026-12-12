@@ -3,16 +3,16 @@
 <updates>
     <update>
         <name>Webmarka Longreads</name>
-        <description>Webmarka Longreads 1.12.1</description>
+        <description>Webmarka Longreads 1.13.0</description>
         <element>pkg_wmarkalongreads</element>
         <type>package</type>
         <client>site</client>
-        <version>1.12.1</version>
-        <infourl title="Webmarka Longreads 1.12.1">https://github.com/bsakhanov/wmarka-updates/releases/tag/pkg_wmarkalongreads-v1.12.1</infourl>
+        <version>1.13.0</version>
+        <infourl title="Webmarka Longreads 1.13.0">https://github.com/bsakhanov/wmarka-updates/releases/tag/pkg_wmarkalongreads-v1.13.0</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/bsakhanov/wmarka-updates/releases/download/pkg_wmarkalongreads-v1.12.1/pkg_wmarkalongreads-v1.12.1.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/bsakhanov/wmarka-updates/releases/download/pkg_wmarkalongreads-v1.13.0/pkg_wmarkalongreads-v1.13.0.zip</downloadurl>
         </downloads>
-        <sha256>0ee3556c9a3c0ec4ba05158eefce93cea70fc0ad688f3008a36ee3635786300a</sha256>
+        <sha256>4da85be44ec55bdb0ab6ef8115f3f1db7dec7071dbcbc3c15c4ab23bcd993dfc</sha256>
         <changelogurl>https://raw.githubusercontent.com/bsakhanov/wmarka-updates/main/pkg_wmarkalongreads/changelog.xml</changelogurl>
         <maintainer>Beibit Sakhanov</maintainer>
         <maintainerurl>https://webmarka.kz</maintainerurl>

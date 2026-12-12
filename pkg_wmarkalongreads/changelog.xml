@@ -4,6 +4,19 @@
     <changelog>
         <element>pkg_wmarkalongreads</element>
         <type>package</type>
+        <version>1.13.0</version>
+        <fix>
+            <item>Сайт без мультиязычности: страница лонгрида не на языке сайта и не «Все» больше не отвечает 404 — алиас ищется на любом языке.</item>
+            <item>A site without multilingual mode: a longread page in a language other than the site language or “All” no longer returns 404 — the alias is looked up in any language.</item>
+        </fix>
+        <addition>
+            <item>Сайт без мультиязычности: языковые версии с общим алиасом получают адреса с кодом языка (/longreads/alias-en), в разделе — одна карточка от лонгрида, язык страницы и подписи полосы — по языку карточки.</item>
+            <item>A site without multilingual mode: language versions sharing an alias get addresses with the language code (/longreads/alias-en), the section shows one card per longread, and the page language and bar labels follow the card language.</item>
+        </addition>
+    </changelog>
+    <changelog>
+        <element>pkg_wmarkalongreads</element>
+        <type>package</type>
         <version>1.12.1</version>
         <fix>
             <item>Страница лонгрида: канонический адрес всегда без строки запроса (?utm_…, ?ln=); адрес ?ln=xx уходит кодом 301 на карточку этого языка, если она есть.</item>
