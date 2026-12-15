@@ -4,6 +4,15 @@
     <changelog>
         <element>pkg_wmarkalongreads</element>
         <type>package</type>
+        <version>1.14.0</version>
+        <addition>
+            <item>Модуль «Webmarka Longreads — витрина»: анонс лонгрида на главной или в любой позиции — крупная плашка с обложкой, заголовком, анонсом и кнопкой и строки с предыдущими лонгридами; закреплённый лонгрид, типы, число строк, срок показа свежего.</item>
+            <item>The “Webmarka Longreads — showcase” module: a longread announcement on the home page or in any position — a large panel with the cover, title, lead and button plus rows with earlier longreads; pinned longread, types, number of rows, how long the latest stays.</item>
+        </addition>
+    </changelog>
+    <changelog>
+        <element>pkg_wmarkalongreads</element>
+        <type>package</type>
         <version>1.13.0</version>
         <fix>
             <item>Сайт без мультиязычности: страница лонгрида не на языке сайта и не «Все» больше не отвечает 404 — алиас ищется на любом языке.</item>
